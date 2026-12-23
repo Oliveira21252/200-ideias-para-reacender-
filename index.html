@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia Educativo · 200 Perguntas & Desafios para Casais Reacenderem a Paixão</title>
+<meta name="description" content="Guia educativo com 200 ideias — 100 perguntas e 100 desafios — organizadas em 14 temas para casais conversarem sobre desejo, carinho e cumplicidade. Sem placar, sem rodadas, no ritmo de vocês.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#150920; --ink:#F3E8F3; --body:#D9C9DF; --muted:#A692B3;
+  --line:rgba(255,255,255,.09); --glass:rgba(255,240,250,.055);
+  --pink:#FF5D8F; --gold:#FFD166; --violet:#B78CFF;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--body);
+  line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(1100px 750px at 88% -6%, rgba(150,30,110,.38), transparent 62%),
+    radial-gradient(1000px 720px at -8% 28%, rgba(88,38,168,.34), transparent 60%),
+    radial-gradient(900px 700px at 72% 104%, rgba(255,93,143,.16), transparent 60%),
+    linear-gradient(180deg,#1B0B2B,#150920);
+}
+.wrap{max-width:900px;margin:0 auto;padding-left:clamp(16px,4.5vw,32px);padding-right:clamp(16px,4.5vw,32px)}
+::selection{background:rgba(255,93,143,.4);color:#fff}
+:focus-visible{outline:2px solid var(--pink);outline-offset:2px;border-radius:6px}
+mark{background:rgba(255,209,102,.32);color:inherit;padding:0 1px;border-radius:2px}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--pink),var(--gold),var(--violet));z-index:60}
+
+/* ============ HERÓI ============ */
+.hero{position:relative;overflow:hidden;text-align:center;padding-top:clamp(52px,9vw,84px);padding-bottom:clamp(18px,4vw,30px)}
+.deco{position:absolute;z-index:0;opacity:.32;pointer-events:none;user-select:none}
+.deco.d1{left:8%;top:16%;font-size:26px;animation:decoFloat 9s ease-in-out infinite alternate}
+.deco.d2{right:7%;top:26%;font-size:22px;animation:decoFloat 11s ease-in-out infinite alternate-reverse}
+.deco.d3{left:6%;bottom:20%;font-size:18px;animation:decoFloat 13s ease-in-out infinite alternate}
+.deco.d4{right:13%;bottom:12%;font-size:20px;animation:decoFloat 10s ease-in-out infinite alternate-reverse}
+.deco.d5{left:18%;top:44%;font-size:16px;animation:decoFloat 12s ease-in-out infinite alternate}
+@keyframes decoFloat{from{transform:translateY(0) rotate(-8deg)}to{transform:translateY(-16px) rotate(8deg)}}
+.hero>.wrap{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700;border:1px solid rgba(255,209,102,.35);background:rgba(255,209,102,.08);border-radius:999px;padding:8px 16px}
+h1{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:clamp(2.15rem,6.5vw,3.5rem);line-height:1.14;margin:20px auto 16px;max-width:22ch;
+  background:linear-gradient(92deg,#FF5D8F 0%,#FFA552 32%,#FFD166 55%,#FF5D8F 100%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 8s linear infinite alternate}
+@keyframes sheen{to{background-position:100% center}}
+.lede{max-width:60ch;margin:0 auto;color:var(--muted);font-size:clamp(.95rem,2.5vw,1.05rem)}
+.lede b{color:var(--body)}
+.stats{display:flex;justify-content:center;gap:10px;margin-top:26px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:9px;background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:.85rem;color:var(--body)}
+.pill b{font-family:'Fraunces',Georgia,serif;font-size:1.15rem;color:var(--gold);font-weight:600}
+
+/* ---- bonecos 3D ---- */
+.scene{display:flex;justify-content:center;margin:30px auto 0;perspective:700px}
+.scene-inner{display:flex;align-items:flex-end;gap:40px;transform-style:preserve-3d;transition:transform .25s ease-out;will-change:transform}
+.buddy{position:relative;border-radius:48% 48% 46% 46%/58% 58% 42% 42%;flex-shrink:0}
+.b1{width:98px;height:106px;animation:bob1 3.2s ease-in-out infinite alternate;
+  background:radial-gradient(115% 115% at 32% 20%,#FFA9C4 0%,#FF6E9C 48%,#C13B77 100%);
+  box-shadow:inset -12px -16px 26px rgba(60,0,35,.35),inset 10px 12px 22px rgba(255,255,255,.28),0 22px 36px rgba(8,2,16,.5)}
+.b2{width:114px;height:122px;animation:bob2 3.7s ease-in-out infinite alternate;
+  background:radial-gradient(115% 115% at 32% 20%,#FFC59B 0%,#FF8F5E 48%,#C4501F 100%);
+  box-shadow:inset -12px -16px 26px rgba(70,20,0,.35),inset 10px 12px 22px rgba(255,255,255,.28),0 22px 36px rgba(8,2,16,.5)}
+.b3{width:76px;height:84px;
+  background:radial-gradient(115% 115% at 32% 20%,#D6BBFF 0%,#A871F0 48%,#6D34B8 100%);
+  box-shadow:inset -10px -12px 22px rgba(30,0,50,.4),inset 8px 10px 18px rgba(255,255,255,.28),0 16px 28px rgba(8,2,16,.5);animation:bob3 3.4s ease-in-out infinite alternate}
+@keyframes bob1{from{transform:translateY(0) rotate(5deg)}to{transform:translateY(-16px) rotate(9deg)}}
+@keyframes bob2{from{transform:translateY(0) rotate(-6deg)}to{transform:translateY(-12px) rotate(-9deg)}}
+@keyframes bob3{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-10px) rotate(3deg)}}
+.eye{position:absolute;top:34%;width:15%;height:20%;background:#2E1126;border-radius:50%;transform-origin:center;animation:blink 4.6s ease-in-out infinite}
+.eye.l{left:26%}.eye.r{right:26%}
+.b2 .eye{top:30%}
+.b3 .eye{top:32%}
+.b3 .eye.r{transform:scaleY(.14);animation:none}
+.eye::after{content:'';position:absolute;width:30%;height:36%;background:#fff;border-radius:50%;top:12%;left:16%;opacity:.92}
+@keyframes blink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+.blush{position:absolute;top:52%;width:17%;height:11%;background:radial-gradient(circle,rgba(255,60,110,.8),transparent 70%);border-radius:50%;filter:blur(1px)}
+.blush.bl{left:10%}.blush.br{right:10%}
+.smile{position:absolute;left:50%;transform:translateX(-50%);top:57%;width:32%;height:17%;border:3.5px solid #2E1126;border-top:none;border-radius:0 0 40px 40px}
+.b2 .smile{top:55%}
+.b3 .smile{top:56%;border-width:3px}
+.hearts,.floaties{position:relative;width:44px;height:150px;flex-shrink:0}
+.floaties{width:30px;height:110px}
+.hearts span,.floaties span{position:absolute;left:50%;bottom:8px;font-size:18px;opacity:0;animation:rise 4.4s ease-in-out infinite}
+.hearts span:nth-child(2){left:16%;font-size:14px;animation-delay:1.5s}
+.hearts span:nth-child(3){left:72%;font-size:16px;animation-delay:2.8s}
+.floaties span:nth-child(2){left:14%;font-size:13px;animation-delay:1.5s}
+.floaties span:nth-child(3){left:74%;font-size:14px;animation-delay:2.9s}
+@keyframes rise{0%{transform:translateY(12px) scale(.7);opacity:0}18%{opacity:.95}72%{opacity:.5}100%{transform:translateY(-108px) scale(1.15) rotate(9deg);opacity:0}}
+.cue{margin-top:26px;color:var(--muted);font-size:1.2rem;animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+
+/* ============ COMO USAR ============ */
+.block-title{font-family:'Fraunces',Georgia,serif;font-weight:600;color:#fff;font-size:clamp(1.35rem,3.2vw,1.75rem);line-height:1.25}
+.block-title::after{content:'';display:block;width:44px;height:3px;background:linear-gradient(90deg,var(--pink),var(--gold));margin-top:10px;border-radius:2px}
+.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:24px 0 6px}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:20px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,93,143,.45)}
+.card .ic{width:46px;height:46px;display:grid;place-items:center;font-size:23px;border-radius:14px;background:linear-gradient(135deg,rgba(255,93,143,.28),rgba(183,140,255,.22));box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}
+.card h3{font-family:'Fraunces',Georgia,serif;font-size:1.02rem;font-weight:600;margin:12px 0 6px;color:#fff}
+.card p{font-size:.87rem;color:var(--muted);line-height:1.6}
+
+/* ============ BARRA DE BUSCA ============ */
+.toolbar{position:sticky;top:0;z-index:50;background:rgba(20,8,30,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line);margin-top:40px;padding:12px 0 10px}
+.searchbox{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:999px;padding:10px 18px;color:var(--muted);transition:border-color .2s,box-shadow .2s}
+.searchbox:focus-within{border-color:var(--pink);box-shadow:0 0 0 4px rgba(255,93,143,.16)}
+.searchbox svg{flex-shrink:0;color:var(--gold)}
+.searchbox input{border:0;outline:0;background:none;font:inherit;width:100%;color:var(--ink)}
+.searchbox input::placeholder{color:var(--muted)}
+.chips{display:flex;gap:8px;overflow-x:auto;margin-top:10px;padding-bottom:2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;border:1px solid var(--line);background:var(--glass);border-radius:999px;padding:7px 14px;font-size:.82rem;color:var(--body);cursor:pointer;transition:all .18s;font-family:inherit}
+.chip:hover{border-color:var(--acc,var(--pink));color:#fff;transform:translateY(-1px)}
+.chip.active{background:linear-gradient(135deg,var(--acc,#FF5D8F),var(--acc2,#D6336C));border-color:transparent;color:#fff;box-shadow:0 6px 18px var(--accSoft,rgba(255,93,143,.3))}
+
+/* ============ TEMAS ============ */
+main{min-height:40vh}
+section.theme{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3.5vw,30px);margin-top:26px;scroll-margin-top:150px;transition:border-color .25s}
+section.theme:hover{border-color:var(--accSoft)}
+#content section.theme:first-of-type{margin-top:30px}
+.tnum{color:var(--acc);font-size:.8em;vertical-align:middle;margin-right:2px}
+.theme-head{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.sicon{width:54px;height:54px;font-size:26px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 12px 28px var(--accSoft),inset 0 1px 0 rgba(255,255,255,.3);flex-shrink:0}
+.tt{flex:1;min-width:210px}
+section.theme h2{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:clamp(1.3rem,3vw,1.65rem);color:#fff}
+.theme-desc{color:var(--muted);font-size:.92rem;margin-top:3px}
+.count{align-self:center;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--acc);background:var(--accSoft);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.tip{margin-top:18px;padding:14px 18px;border-left:3px solid var(--acc);background:linear-gradient(90deg,var(--accSoft),transparent 85%);border-radius:4px 14px 14px 4px}
+.tip-label{display:block;font-size:10.5px;letter-spacing:.18em;color:var(--acc);text-transform:uppercase;font-weight:700;margin-bottom:5px}
+.tip p{font-size:.87rem;color:var(--body);line-height:1.65}
+ul.items{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:10px;margin-top:18px}
+.item{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07);transition:transform .18s,border-color .18s,box-shadow .18s,background .18s}
+.item:hover{transform:translateY(-2px);border-color:var(--acc);box-shadow:0 10px 24px var(--accSoft);background:rgba(255,255,255,.07)}
+.em{font-size:19px;width:38px;height:38px;flex-shrink:0;display:grid;place-items:center;border-radius:12px;background:var(--accSoft);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 4px 12px rgba(0,0,0,.28)}
+.qnum{font-family:'Fraunces',Georgia,serif;color:var(--acc);font-size:.85rem;min-width:1.5em;text-align:right;padding-top:3px;font-variant-numeric:tabular-nums}
+.qtext{font-size:.92rem;line-height:1.55;color:var(--ink)}
+.empty{display:none;text-align:center;color:var(--muted);font-family:'Fraunces',Georgia,serif;font-style:italic;padding:52px 16px 8px;font-size:1.05rem}
+
+/* ============ BANNER DOS DESAFIOS ============ */
+.banner{background:linear-gradient(120deg,rgba(255,93,143,.12),rgba(183,140,255,.10) 60%,rgba(255,209,102,.10));border:1px solid rgba(255,93,143,.3);border-radius:22px;padding:clamp(18px,3.5vw,28px);margin-top:34px;display:flex;gap:22px;align-items:center;flex-wrap:wrap;scroll-margin-top:150px}
+.banner .txt{flex:1;min-width:250px}
+.banner h3{font-family:'Fraunces',Georgia,serif;font-weight:600;color:#fff;font-size:clamp(1.2rem,2.8vw,1.5rem)}
+.banner p{color:var(--body);font-size:.92rem;margin-top:6px}
+.banner .mini{display:flex;align-items:flex-end;gap:14px}
+
+/* ============ BLOCOS FINAIS ============ */
+.block{margin-top:46px;scroll-margin-top:150px}
+.panel{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3.5vw,30px);margin-top:22px}
+ul.plain{list-style:none}
+ul.plain li{padding:13px 0;border-bottom:1px solid var(--line);font-size:.93rem;color:var(--body);line-height:1.65}
+ul.plain li:last-child{border-bottom:0}
+ul.plain strong{color:var(--gold);font-weight:600}
+.block p.pp{margin-top:12px;color:var(--body);font-size:.95rem;max-width:70ch}
+dl.gloss{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px 30px}
+dl.gloss .item{background:none;border:0;padding:0;box-shadow:none}
+dl.gloss .term{font-family:'Fraunces',Georgia,serif;color:#FFC2D1;font-weight:600;font-size:1rem;display:block}
+dl.gloss .def{color:var(--muted);font-size:.89rem;line-height:1.6;margin-top:3px}
+
+footer{margin-top:56px;border-top:1px solid var(--line);padding:30px 16px 44px;text-align:center;color:var(--muted);font-size:.82rem;line-height:1.8}
+footer .foot-note{margin-top:8px;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#7E6B8C}
+
+#top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.09);backdrop-filter:blur(8px);color:var(--pink);display:none;place-items:center;cursor:pointer;z-index:55;box-shadow:0 8px 20px rgba(8,2,16,.5);transition:transform .2s,border-color .2s}
+#top:hover{transform:translateY(-3px);border-color:var(--pink)}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .b1,.b2,.b3,.eye,.hearts span,.floaties span,.deco,.cue,h1{animation:none!important}
+}
+@media (max-width:480px){
+  .b1{width:80px;height:88px}.b2{width:94px;height:101px}
+  .scene-inner{gap:26px}
+  .hearts{width:34px;height:120px}
+}
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="hero">
+  <span class="deco d1" aria-hidden="true">💋</span><span class="deco d2" aria-hidden="true">🌹</span><span class="deco d3" aria-hidden="true">✨</span><span class="deco d4" aria-hidden="true">💫</span><span class="deco d5" aria-hidden="true">🔥</span>
+  <div class="wrap">
+    <p class="eyebrow">💞 Guia educativo para casais · 18+</p>
+    <h1>200 ideias para reacender a paixão</h1>
+    <p class="lede"><b>Cem perguntas indiscretas + cem desafios provocantes</b>, com um emoji provocador em cada ideia, organizados em 14 temas. Isto não é um jogo: sem placar, sem rodadas e sem penalidades — apenas combustível para a conversa e a cumplicidade de vocês. 💗</p>
+    <div class="stats" role="list">
+      <span class="pill" role="listitem">💌 <b>200</b> ideias</span>
+      <span class="pill" role="listitem">🗂️ <b>14</b> temas</span>
+      <span class="pill" role="listitem">🚫 <b>0</b> placares</span>
+    </div>
+    <div class="scene" id="scene" aria-hidden="true">
+      <div class="scene-inner">
+        <div class="buddy b1"><span class="eye l"></span><span class="eye r"></span><span class="blush bl"></span><span class="blush br"></span><span class="smile"></span></div>
+        <div class="hearts"><span>💗</span><span>✨</span><span>💗</span></div>
+        <div class="buddy b2"><span class="eye l"></span><span class="eye r"></span><span class="blush bl"></span><span class="blush br"></span><span class="smile"></span></div>
+      </div>
+    </div>
+    <p class="cue" aria-hidden="true">↓</p>
+  </div>
+</header>
+
+<section class="wrap" aria-label="Como usar este guia">
+  <h2 class="block-title">Como usar este guia 💡</h2>
+  <div class="principles">
+    <div class="card reveal"><span class="ic" aria-hidden="true">🔐</span><h3>Consentimento em primeiro lugar</h3><p>Nenhuma ideia é obrigatória. Combinem que qualquer um pode pular sem explicação e sem penalidade — cada resposta é um convite à conversa, nunca um contrato.</p></div>
+    <div class="card reveal"><span class="ic" aria-hidden="true">⏳</span><h3>Um tema por vez</h3><p>Não precisa virar maratona. Uma pergunta no jantar, um desafio por noite: deixem espaço para o silêncio e para o que surgir no caminho.</p></div>
+    <div class="card reveal"><span class="ic" aria-hidden="true">🔄</span><h3>Quem propõe, também responde</h3><p>Na vulnerabilidade recíproca, expor-se primeiro abre espaço para o outro se abrir sem se sentir julgado. Troquem os papéis a cada ideia.</p></div>
+    <div class="card reveal"><span class="ic" aria-hidden="true">🧭</span><h3>Curiosidade, sem cobrança</h3><p>Trate cada resposta como informação para conhecer o outro, não como lista de tarefas. Algo despertar interesse não significa que precise acontecer.</p></div>
+  </div>
+</section>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="searchbox">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="search" id="search" placeholder="Buscar pergunta, desafio ou palavra…" aria-label="Buscar ideia">
+    </div>
+    <div class="chips" id="chips" aria-label="Filtrar por tema"></div>
+  </div>
+</div>
+
+<main class="wrap" id="content" aria-live="polite">
+  <noscript><style>.reveal{opacity:1;transform:none}</style><p style="padding:40px 0;color:#A692B3">Ative o JavaScript para ver as 200 ideias do guia.</p></noscript>
+</main>
+<p class="empty" id="empty">🔍 Nenhuma ideia encontrada — tente outra palavra.</p>
+
+<section class="wrap block reveal" id="antes">
+  <h2 class="block-title">O que ajuda antes de começar ✨</h2>
+  <div class="panel">
+    <ul class="plain">
+      <li><strong>📵 Logística resolvida.</strong> Celulares em silêncio, ambiente privado e tempo sem pressa reduzem a carga mental que distrai antes mesmo de a conversa começar.</li>
+      <li><strong>🕯️ Ambiente ajustado.</strong> Luz, temperatura, música e conforto influenciam diretamente a receptividade — pequenos detalhes preparam o terreno para temas mais profundos.</li>
+      <li><strong>🎒 Variedade de temas à mão.</strong> Tenha ideias leves e profundas disponíveis para acompanhar o clima do momento; um bom "plano B" salva a noite sem drama nem culpa.</li>
+      <li><strong>🪞 Antecipe suas reações.</strong> Antes de perguntar algo delicado, pense como você acolheria uma resposta oposta à esperada. Curiosidade genuína vale mais do que qualquer reação defensiva.</li>
+      <li><strong>🎛️ Entenda os freios.</strong> No modelo de controle dual, excitação e inibição funcionam juntas: cansaço, ansiedade e distração freiam o desejo com mais força do que qualquer técnica acelera.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap block reveal" id="depois">
+  <h2 class="block-title">Depois da conversa 🫶</h2>
+  <div class="panel">
+    <p class="pp">O encerramento faz parte do exercício. Diga o que você gostou de ouvir, agradeça pela honestidade e ofereça carinho se houver receptividade — o modo como cada um é tratado depois de se expor define a vontade de repetir a experiência.</p>
+    <p class="pp">Resista à tentação de transformar cada resposta em plano imediato. A chamada pressão antecipatória faz a pessoa se preocupar com o que vem depois em vez de aproveitar o momento; uma boa conversa não precisa "render" nada além de proximidade. 💗</p>
+  </div>
+</section>
+
+<section class="wrap block reveal" id="conceitos">
+  <h2 class="block-title">Conceitos que podem ajudar 🎓</h2>
+  <div class="panel">
+    <dl class="gloss">
+      <div class="item"><dt class="term">🕰️ Nostalgia erótica</dt><dd class="def">Lembrar quando e por que a atração começou reativa essas mesmas emoções — e indica quais partes da relação merecem ser retomadas.</dd></div>
+      <div class="item"><dt class="term">🫂 Vulnerabilidade recíproca</dt><dd class="def">Quem se expõe primeiro abre espaço para o outro fazer o mesmo sem se sentir na defensiva.</dd></div>
+      <div class="item"><dt class="term">🎈 Demanda orgásmica</dt><dd class="def">Quando o prazer vira tarefa com meta a cumprir. Retirar a expectativa devolve leveza ao momento.</dd></div>
+      <div class="item"><dt class="term">🎛️ Modelo de controle dual</dt><dd class="def">Excitação e inibição funcionam juntas: ansiedade, fadiga e distração são freios que precisam ser cuidados, não ignorados.</dd></div>
+      <div class="item"><dt class="term">🖐️ Foco sensorial</dt><dd class="def">Técnica de terapia sexual: alternar tocar e ser tocado(a) sem objetivo, redescobrindo o prazer do contato em si.</dd></div>
+      <div class="item"><dt class="term">⏳ Pressão antecipatória</dt><dd class="def">A expectativa criada antes mesmo do momento íntimo. Abrir mão de resultados é o que sustenta a espontaneidade.</dd></div>
+      <div class="item"><dt class="term">🤸 Flexibilidade erótica</dt><dd class="def">Capacidade de explorar formas variadas de prazer com curiosidade, respeitando os limites combinados — convite, nunca obrigação.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <p>Feito com 💗 para casais adultos. Consentimento, privacidade e respeito valem para tudo o que nascer daqui — inclusive para o que vocês escolherem não fazer.</p>
+  <p class="foot-note">Página estática · nenhum dado é coletado ou enviado</p>
+</footer>
+
+<button id="top" aria-label="Voltar ao topo">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</button>
+
+<script>
+const THEMES=[
+{id:'gelo',num:'01',title:'Quebrar o gelo',icon:'❄️',noun:'perguntas',desc:'Para reacender a memória da atração inicial e começar a conversa com leveza.',acc:'#6EE7F9',acc2:'#0E9FBF',soft:'rgba(110,231,249,.16)',tip:'A lembrança do que despertou a atração no começo é material precioso: essa "nostalgia erótica" mostra quais partes da relação merecem ser retomadas. Enquanto houver sorriso, flerte um pouco — e ouça a resposta com atenção de verdade.',items:[
+  ["💘","O que te atraiu em mim logo no começo?"],
+  ["🪞","Em quais momentos você me acha mais bonito(a)?"],
+  ["👗","Qual dos meus looks você é secretamente fã?"],
+  ["😳","O que eu faço sem perceber que você acha atraente?"],
+  ["🦋","Quando foi a última vez que eu te deixei com frio na barriga?"],
+  ["😊","O que eu digo que sempre te faz corar?"],
+  ["🤭","Qual foi a primeira coisa que você contou aos seus amigos sobre mim?"],
+  ["🌹","Qual dos nossos encontros foi o mais romântico?"],
+  ["😏","Qual é a sua forma favorita de eu flertar com você?"],
+  ["🎶","Que música te traz de volta os nossos primeiros tempos juntos?"],
+  ["💫","Qual característica física minha você gostaria que eu valorizasse mais?"],
+  ["🐻","Qual é o seu apelido favorito para mim quando estamos a sós?"],
+  ["💭","O que passava pela sua cabeça logo antes do nosso primeiro beijo?"],
+  ["💖","Qual foi a coisa mais encantadora que eu já fiz?"],
+  ["👀","Se nos encontrássemos hoje pela primeira vez, como você chamaria a minha atenção?"]
+]},
+{id:'humor',num:'02',title:'Humor que aproxima',icon:'😂',noun:'perguntas',desc:'Para rir juntos e tirar o peso do assunto.',acc:'#FFD166',acc2:'#DFA822',soft:'rgba(255,209,102,.16)',tip:'Pratique a vulnerabilidade recíproca: se a pessoa compartilhar uma história íntima, compartilhe a sua também. Rir de si próprio primeiro evita que o outro se sinta na defensiva.',items:[
+  ["😂","Qual é a sua lembrança mais engraçada do quarto?"],
+  ["😜","Você já ensaiou uma careta sedutora para o espelho?"],
+  ["🤪","Qual é o apelido romântico mais engraçado que você conseguiria inventar para mim?"],
+  ["🎤","Qual foi a pior cantada que você já ouviu de mim?"],
+  ["😅","Você já tentou flertar comigo num dia em que eu estava completamente distraído(a)?"],
+  ["😆","Qual foi a coisa mais hilária que eu já fiz tentando te impressionar?"],
+  ["👚","Qual foi o seu maior deslize com o guarda-roupa?"],
+  ["😷","Entre nós dois, quem tem o pior hálito matinal?"],
+  ["🙈","Qual foi a desculpa mais ridícula que já inventamos para arranjar um tempo a sós?"],
+  ["🩲","Qual é a coisa mais engraçada que você já me viu fazer de roupa íntima?"],
+  ["🫢","Você já se pegou rindo no momento errado durante um jantar romântico?"],
+  ["🎬","Qual seria o título de uma comédia sobre a nossa vida amorosa?"],
+  ["😬","Qual é a coisa menos sedutora que eu faço com regularidade?"],
+  ["🎪","Qual personagem fictício nos daria o pior conselho amoroso de todos?"],
+  ["🙊","O que de mais embaraçoso aconteceu no nosso primeiro encontro — e você nunca me contou?"]
+]},
+{id:'desejo',num:'03',title:'O que desperta desejo',icon:'🔥',noun:'perguntas',desc:'Para descobrir o que desperta o outro hoje.',acc:'#FF5D8F',acc2:'#D6336C',soft:'rgba(255,93,143,.16)',tip:'Não aceite a primeira resposta como frase final: interesse-se também pelo quando e pelo porquê. O que desperta desejo depende muito do contexto.',items:[
+  ["😍","O que eu faço que te faz me achar incrivelmente atraente?"],
+  ["🤗","Que tipo de carinho você gostaria que eu demonstrasse com mais frequência?"],
+  ["😘","Qual é a sua forma favorita de eu te beijar?"],
+  ["🔥","Que tipo de elogio te faz se sentir desejado(a)?"],
+  ["🎲","Você prefere uma noite romântica planejada ou algo espontâneo?"],
+  ["🕯️","Que tipo de ambiente te faz sentir à vontade durante a intimidade?"],
+  ["🤝","Qual é a sua maneira favorita de eu demonstrar confiança em você?"],
+  ["😉","Você prefere brincadeiras carinhosas ou elogios diretos?"],
+  ["🌷","Que gesto simples meu te faz se sentir especial no dia a dia?"],
+  ["💆","Que tipo de toque te ajuda a relaxar depois de um dia puxado?"],
+  ["🛋️","O que eu faço em casa que te faz sentir mais perto de mim?"],
+  ["🌅","Você prefere gestos românticos pela manhã ou à noite?"],
+  ["🥂","O que torna um encontro romântico realmente especial para você?"],
+  ["🤫","Existe algo sobre as suas preferências na intimidade que você sempre quis me contar?"],
+  ["🌙","O que te ajuda a desligar do trabalho e simplesmente ficar comigo?"]
+]},
+{id:'fantasia',num:'04',title:'Fantasia e imaginação',icon:'✨',noun:'perguntas',desc:'Para explorar a imaginação sem compromisso com a realidade.',acc:'#B78CFF',acc2:'#8B5CF6',soft:'rgba(183,140,255,.16)',tip:'Fantasia é diferente de plano. Curtir a ideia não significa querer realizá-la — descubra em qual dos dois casos vocês estão antes de marcar qualquer coisa no calendário.',items:[
+  ["💫","Qual é uma fantasia romântica que você nunca me contou?"],
+  ["🗺️","Qual é o lugar mais inusitado que você já imaginou para nós dois?"],
+  ["🕶️","Você já imaginou a gente se conhecendo como estranhos e flertando de novo?"],
+  ["🎥","Que cena sensual de filme você gostaria de recriar comigo?"],
+  ["🎁","Qual é a surpresa que você sempre quis que eu te desse?"],
+  ["🏝️","Se tivéssemos um fim de semana inteiro só para nós, o que você gostaria de fazer?"],
+  ["🎭","Você já pensou em experimentar um jogo de interpretação de papéis?"],
+  ["🤔","Existe algo que você gosta de imaginar, mas que não necessariamente faria?"],
+  ["✈️","Como seria a sua escapadela romântica perfeita?"],
+  ["📖","Que tipo de personagem te prende em uma história de fantasia?"],
+  ["⏳","O que mudou nas nossas fantasias ao longo do tempo?"],
+  ["💤","Você já teve algum sonho comigo que ainda se lembra hoje?"],
+  ["🫣","Existe algo sobre a nossa vida sexual que você tem um pouco de vergonha de mencionar?"],
+  ["🌌","Como seria a sua noite ideal se você não precisasse se preocupar com nada?"],
+  ["🔮","Qual fantasia você gostaria de explorar junto comigo?"]
+]},
+{id:'necessidades',num:'05',title:'Desejos e necessidades',icon:'💞',noun:'perguntas',desc:'Para entender o que cria segurança, prazer e liberdade de verdade.',acc:'#45E0C2',acc2:'#14A896',soft:'rgba(69,224,194,.15)',tip:'Evite transformar prazer em meta. Quando o orgasmo vira obrigação, o momento perde a leveza — pergunte o que ajudaria a aproveitar a experiência sem pressão.',items:[
+  ["🧠","O que faz você se sentir emocionalmente pronto(a) para a intimidade?"],
+  ["💡","Qual é a sua maneira favorita de eu iniciar a intimidade?"],
+  ["🗣️","O que te faz sentir à vontade para expressar os seus desejos?"],
+  ["💗","Existe algo sobre o seu prazer que você gostaria que eu entendesse melhor?"],
+  ["🌈","O que seria uma vida sexual satisfatória para você?"],
+  ["💬","Quão fácil é para você me dizer quando algo não está funcionando?"],
+  ["💃","O que te faz sentir mais confiante em relação ao seu próprio corpo?"],
+  ["😔","Você já se sentiu pressionado(a) a demonstrar desejo?"],
+  ["🫧","O que você faz para relaxar quando a sua mente não está no lugar certo?"],
+  ["🤍","Como você gostaria que eu reagisse nos dias em que você não estiver com vontade?"],
+  ["🛁","Quão à vontade você se sente para conversar sobre prazer solo e masturbação?"],
+  ["🛏️","Qual é uma coisa que você gostaria que melhorássemos na cama?"],
+  ["🌫️","O que faz você se sentir emocionalmente desconectado(a) durante a intimidade?"],
+  ["🫂","Que tipo de carinho você valoriza depois?"],
+  ["📝","Qual é algo sobre as suas necessidades que você nunca encontrou palavras para dizer?"]
+]},
+{id:'rotina',num:'06',title:'Rotina do casal',icon:'🏡',noun:'perguntas',desc:'Para trazer o romance de volta ao meio do cotidiano.',acc:'#FFA552',acc2:'#E87A1F',soft:'rgba(255,165,82,.16)',tip:'Se a resposta for "sinto falta dos encontros improvisados", marque um. Os papéis do cotidiano tendem a consumir o espaço do amante — vale reservá-lo de volta.',items:[
+  ["🍷","Qual é a lembrança mais sensual que você tem de nós?"],
+  ["🥺","O que fazíamos no começo do relacionamento e que você sente falta em segredo?"],
+  ["❤️","Em quais momentos você se sente mais amado(a) por mim?"],
+  ["🥀","Qual hábito romântico nós perdemos quando a rotina tomou conta?"],
+  ["😈","O que te faz me enxergar como amante, e não apenas como parceiro(a) de todos os dias?"],
+  ["🔑","Qual é a sua lembrança favorita de quando a casa era só nossa?"],
+  ["🌊","Como a sua necessidade de intimidade mudou desde o começo?"],
+  ["🌟","O que eu costumava fazer e que te fazia se sentir especial?"],
+  ["🍕","Como seria o seu encontro ideal para uma noite de semana?"],
+  ["🫱","Em que momentos você sente que eu te procuro mais?"],
+  ["🛌","O que você mudaria na nossa rotina antes de dormir?"],
+  ["⏰","O que te ajuda a se sentir próximo(a) de mim mesmo(a) em semanas muito corridas?"],
+  ["📅","Qual seria uma forma simples de retomar a intimidade esta semana?"],
+  ["🎂","Que aventura você gostaria que vivêssemos antes do nosso próximo aniversário?"],
+  ["⏪","Se pudéssemos reviver uma noite do nosso relacionamento, qual você escolheria?"]
+]},
+{id:'aventura',num:'07',title:'Curiosidade e aventura',icon:'🎢',noun:'perguntas',desc:'Para casais curiosos — sempre no ritmo de cada um.',acc:'#FF7A59',acc2:'#E04E2A',soft:'rgba(255,122,89,.16)',tip:'Antes de agir sobre qualquer resposta, experimente a lista Sim / Não / Talvez: "quero tentar", "não é opção", "vale conversar mais". Ter interesse não cria obrigação.',items:[
+  ["🪂","Qual é a coisa mais ousada que você imagina que nós dois poderíamos fazer juntos?"],
+  ["🍎","Existe algum tabu comum que sempre despertou a sua curiosidade?"],
+  ["🔗","Você já teve vontade de saber mais sobre práticas como BDSM ou fetiches?"],
+  ["🌪️","O que torna uma experiência íntima desconhecida tão excitante para você?"],
+  ["🔄","O que você acha de nos revezarmos em conduzir a intimidade?"],
+  ["🌶️","O que você achava que odiaria — mas acabou gostando?"],
+  ["🚧","Existe algum limite que você gostaria que abordássemos com mais franqueza?"],
+  ["🎓","Você toparia participar comigo de um workshop sobre intimidade?"],
+  ["🌱","Existe algo fora do comum que te interesse, mas que você ainda não se sinta pronto(a) para explorar?"],
+  ["🧭","Qual nova experiência você realmente gostaria de viver comigo?"]
+]},
+{id:'jdiv',num:'08',title:'Desafios divertidos',icon:'🎭',noun:'desafios',desc:'Para rir juntos e soltar a criatividade.',acc:'#9BE564',acc2:'#6FBF2E',soft:'rgba(155,229,100,.15)',tip:'Escolham desafios em que nenhum dos dois é bom (dançar, cantar, desenhar): compartilhar uma experiência nova revela lados inéditos um do outro — não precisam ser brilhantes, basta experimentar.',items:[
+  ["🎙️","Diga a sua pior cantada de todos os tempos — e não ria."],
+  ["📽️","Recrie a maneira como você acha que eu flerto com você."],
+  ["💍","Faça um pedido de casamento dramático usando um objeto doméstico qualquer."],
+  ["🎸","Faça uma serenata para mim com a canção de amor mais brega que você conhece."],
+  ["🤳","Recrie a selfie mais antiga do nosso casal."],
+  ["🐶","Invente um apelido ridículo para o meu animal de estimação — e use-o pelo resto da noite."],
+  ["🕺","Faça uma coreografia de 30 segundos ao som de uma música à sua escolha."],
+  ["🪄","Recrie a sua primeira impressão de mim."],
+  ["🍓","Tente me fazer corar usando apenas três palavras."],
+  ["🎨","Desenhe um retrato meu de olhos fechados."],
+  ["📢","Invente um anúncio engraçado me apresentando como o parceiro(a) perfeito(a)."],
+  ["🤹","Faça a sua melhor imitação de um personagem de comédia romântica."],
+  ["🦁","Descreva nosso relacionamento como se narrasse um documentário sobre a vida selvagem."],
+  ["👁️","Me desafie para uma competição de quem encara mais tempo sem sorrir."],
+  ["🎯","Conte a sua lembrança mais engraçada de nós — e veja se eu adivinho qual é."]
+]},
+{id:'jflerte',num:'09',title:'Flerte e tensão',icon:'😏',noun:'desafios',desc:'Para provar que a paquera dos primeiros tempos continua viva.',acc:'#FF8FB1',acc2:'#E05A86',soft:'rgba(255,143,177,.16)',tip:'Se elogiar num desafio, faça sem esperar nada em troca: afeto incondicional deixa a paquera mais leve — e a pessoa aproveita o momento sem se sentir cobrada.',items:[
+  ["🌆","Me convide para sair como se nunca tivéssemos nos conhecido."],
+  ["👂","Sussurre três coisas que você acha atraentes em mim."],
+  ["🫦","Lance o seu olhar mais sedutor, sem dizer uma única palavra."],
+  ["👠","Escolha uma roupa que você adoraria me ver no nosso próximo encontro."],
+  ["🏆","Faça um elogio que não tenha nada a ver com as minhas funções do dia a dia."],
+  ["📝","Escreva um bilhete atrevido e esconda-o onde eu eventualmente vou encontrar."],
+  ["👋","Recrie a maneira como nos cumprimentávamos quando começamos a namorar."],
+  ["💭","Diga-me o que você estava pensando antes do nosso primeiro beijo."],
+  ["😗","Me dê um beijo lento — se ambos estiverem com vontade."],
+  ["🥰","Descreva-me em três palavras que você usaria para o seu parceiro(a) ideal."],
+  ["🎧","Escolha uma música que te faz lembrar do nosso primeiro encontro."],
+  ["💎","Faça um elogio que não possa usar as palavras bonito(a), lindo(a) ou sexy."],
+  ["🍑","Passe um minuto inteiro tentando me fazer corar."],
+  ["✨","Diga-me uma coisa sobre a minha aparência que você admira em segredo."],
+  ["🌜","Deixe uma pequena surpresa sedutora para eu encontrar antes de dormir."]
+]},
+{id:'jrom',num:'10',title:'Desafios românticos',icon:'🌹',noun:'desafios',desc:'Para aumentar a conexão antes de qualquer coisa.',acc:'#FFC2D1',acc2:'#E88AA6',soft:'rgba(255,194,209,.15)',tip:'Quando a pessoa disser o que gosta no relacionamento, não responda só "obrigado": olhe nos olhos e diga o que aquilo significa para você. Isso é empatia de verdade.',items:[
+  ["🩰","Vamos dançar colados ao som da nossa música."],
+  ["✍️","Escreva uma pequena carta de amor e leia em voz alta."],
+  ["🙏","Diga três coisas pelas quais você é grato(a) no nosso relacionamento."],
+  ["🖼️","Escolha uma foto antiga nossa e me diga por que você gosta dela."],
+  ["🍹","Prepare a minha bebida favorita sem perguntar como eu quero."],
+  ["🎟️","Planeje um encontro surpresa — dentro do orçamento que combinarmos."],
+  ["🤲","Segure a minha mão e diga algo de que você se orgulha em nós dois."],
+  ["🎞️","Recrie um momento verdadeiramente significativo do nosso primeiro encontro."],
+  ["🎵","Crie uma playlist que conte a história do nosso relacionamento."],
+  ["🛡️","Faça um elogio sincero sobre algo que me deixa inseguro(a)."],
+  ["🌻","Diga uma coisa que você sempre apreciou, mas nunca reconheceu em voz alta."],
+  ["🚶","Leve-me para passear — e deixe o seu celular em casa."],
+  ["📜","Escolha uma tradição romântica esquecida para resgatarmos."],
+  ["🌠","Escreva como você gostaria que fosse a nossa vida daqui a dez anos."],
+  ["🧘","Reserve uma hora sem interrupções para o nosso próximo encontro."]
+]},
+{id:'jsens',num:'11',title:'Desafios sensuais',icon:'🕯️',noun:'desafios',desc:'Para redescobrir o toque sem pressa nem objetivo.',acc:'#C490FF',acc2:'#9257D9',soft:'rgba(196,144,255,.16)',tip:'Inspire-se no foco sensorial da terapia sexual: alternem tocar e receber toque sem meta de excitação — observem calor, textura e pressão, e depois troquem os papéis.',items:[
+  ["🖐️","Segure a minha mão, feche os olhos e trace lentamente as linhas da minha palma."],
+  ["🌿","Ofereça uma massagem relaxante — ombros, pés, mãos, costas ou onde preferir."],
+  ["🫀","Coloque a mão no meu peito e sinta o meu coração por 30 segundos."],
+  ["🌬️","Me abrace e respire no meu ritmo, percebendo o contato dos nossos corpos."],
+  ["🕯️","Feche os olhos enquanto seguro duas velas com aromas diferentes perto de você — e escolha o seu favorito."],
+  ["🪶","Passe as pontas dos dedos pelo meu antebraço, alternando pressão de pena e firmeza."],
+  ["👐","Passe os dedos pelo meu cabelo e descubra qual pressão eu prefiro."],
+  ["😌","Encoste a sua testa na minha e sincronize a respiração por cinco ciclos lentos."],
+  ["💋","Me dê três tipos diferentes de beijo — e me diga qual você gostou mais de dar."],
+  ["🧸","Guie os meus braços e mostre exatamente como você gosta de ser abraçado(a)."],
+  ["😽","Abrace-me pela cintura, olhe nos meus olhos e me beije como se estivesse esperando o dia inteiro."],
+  ["🧣","Feche os olhos enquanto passo lenço de seda, algodão e toalha macia no seu antebraço — e tente identificar cada um."],
+  ["💓","Deite com a cabeça no meu peito e passe cinco minutos ouvindo os batimentos."],
+  ["🚿","Compartilhe um abraço sob um chuveiro quente e apenas sinta a água na pele."],
+  ["⌛","Troque um beijo lento de 30 segundos, sem pressa nenhuma para se afastar."]
+]},
+{id:'jquarto',num:'12',title:'Desafios para o quarto',icon:'🛏️',noun:'desafios',desc:'Para testar confiança e cumplicidade a dois.',acc:'#F26FD8',acc2:'#C239AE',soft:'rgba(242,111,216,.15)',tip:'Não transforme desafios em estratégia secreta: se cada carinho vier com expectativa, nasce a pressão antecipatória. Aproveite o momento pelo que ele é — a menos que ambos queiram mais.',items:[
+  ["🤐","Me despe sem dizer uma única palavra."],
+  ["🪩","Faça a sua dança no colo mais sensual ao som da música que escolher."],
+  ["🍃","Sussurre no meu ouvido a sua fantasia mais ousada."],
+  ["🧡","Me beije num lugar onde você normalmente não me beija."],
+  ["👙","Faça um striptease particular ao som da sua música favorita."],
+  ["🕶️","Vende os meus olhos e me surpreenda com um beijo apaixonado."],
+  ["😻","Diga exatamente o que você acha irresistível no meu corpo."],
+  ["🧲","Pegue a minha mão e guie-a para onde você quer que eu toque."],
+  ["💟","Recrie o beijo mais apaixonado que já trocamos."],
+  ["😉","Me lance o seu olhar mais sedutor do outro lado da sala."],
+  ["✉️","Escreva uma fantasia e a esconda debaixo do meu travesseiro."],
+  ["👕","Use apenas uma camisa larga na próxima vez que ficarmos a sós."],
+  ["🫶","Me abrace com força e diga o quanto sentiu a minha falta."],
+  ["🍒","Me surpreenda com a minha maneira favorita de iniciar a intimidade."],
+  ["🧩","Me despe peça por peça, dando um beijo entre cada uma."]
+]},
+{id:'jmsg',num:'13',title:'Provocação por mensagem',icon:'📱',noun:'desafios',desc:'Para provocar à distância e manter a faísca acesa.',acc:'#61A5FA',acc2:'#2F7BE0',soft:'rgba(97,165,250,.16)',tip:'Consentimento digital também importa: garanta que a pessoa está num lugar privado e à vontade antes de enviar algo pessoal — e nada de salvar ou compartilhar sem permissão.',items:[
+  ["📸","Tire uma selfie provocante usando apenas a minha camisa favorita."],
+  ["🔊","Grave um áudio sussurrando o que normalmente só diria no quarto."],
+  ["🔟","Descreva a sua fantasia mais ousada sobre nós em exatamente dez palavras."],
+  ["👖","Me diga qual peça da minha roupa você tiraria primeiro."],
+  ["🛍️","Encontre uma foto da roupa mais sexy que você adoraria me ver hoje à noite."],
+  ["🥵","Dê três dicas picantes sobre o que planejou para a nossa próxima noite."],
+  ["⌨️","Complete a frase: se você estivesse aqui agora, a primeira coisa que eu faria seria…"],
+  ["⚡","Diga qual parte do meu corpo você acha mais difícil de resistir."],
+  ["😝","Desafie-me a te fazer corar com apenas cinco palavras."],
+  ["🫠","Confesse o pensamento mais impróprio que teve sobre mim hoje."],
+  ["🎼","Escolha a música para a qual faria um striptease — e me faça adivinhar o porquê."],
+  ["😼","Descreva a sua forma favorita de ser seduzido(a) sem usar a palavra beijo."],
+  ["🌃","Flerte comigo como se fôssemos dois estranhos que não conseguem desgrudar os olhos."],
+  ["📯","Revele uma fantasia íntima que nunca teve coragem de compartilhar."],
+  ["🎀","Dê duas surpresas picantes para esta noite — sem revelar todos os detalhes."]
+]},
+{id:'jous',num:'14',title:'Desafios ousados',icon:'🗝️',noun:'desafios',desc:'Para casais curiosos que querem sair da rotina.',acc:'#FF4D6D',acc2:'#C9184A',soft:'rgba(255,77,109,.16)',tip:'Flexibilidade erótica é explorar com curiosidade, não obsessão por metas. Definam os limites antes — um desafio é um convite, nunca uma obrigação.',items:[
+  ["🏕️","Experimentem intimidade ao ar livre, num local privado e seguro."],
+  ["🚗","Experimentem uma posição nova no carro, num lugar seguro e privado."],
+  ["🎠","Experimentem um acessório novo para o quarto, como um balanço."],
+  ["🪢","Experimentem bondage leve, com algemas de liberação rápida."],
+  ["🎭","Escolham um cenário de interpretação de papéis e vistam os personagens."],
+  ["🕊️","Explorem juntos novas formas de prazer, sem pressionar ninguém por resultados."],
+  ["💬","Conversem sobre mudar a dinâmica habitual do quarto — qualquer novidade só se ambos estiverem curiosos e de acordo."],
+  ["👥","Discutam a possibilidade de um ménage à trois: desejos, limites e o que é inegociável."],
+  ["🏨","Reserve um quarto de hotel para uma noite fora da rotina."],
+  ["🐌","Experimentem esfregar-se juntos, devagar, sem cobrar orgasmo de ninguém."]
+]}
+];
+const $=s=>document.querySelector(s);
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const BANNER=`<div class="banner reveal">
+  <div class="mini" aria-hidden="true">
+    <div class="buddy b3"><span class="eye l"></span><span class="eye r"></span><span class="blush bl"></span><span class="blush br"></span><span class="smile"></span></div>
+    <div class="floaties"><span>💬</span><span>✨</span><span>🔥</span></div>
+  </div>
+  <div class="txt">
+    <h3>E mais 100: ideias de desafios 🔥</h3>
+    <p>Se as perguntas abrem a conversa, os desafios são convites para a ação — sempre opcionais, nunca obrigações. Usem apenas os que fizerem sentido para vocês hoje, e passem os que não quiserem. 😉</p>
+  </div>
+</div>`;
+
+const content=$('#content'),chipsEl=$('#chips'),input=$('#search'),emptyEl=$('#empty');
+
+chipsEl.innerHTML=`<button class="chip active" data-t="todos" style="--acc:#FF5D8F;--acc2:#D6336C;--accSoft:rgba(255,93,143,.3)">✨ Todas (200)</button>`+
+  THEMES.map(t=>`<button class="chip" data-t="${t.id}" style="--acc:${t.acc};--acc2:${t.acc2};--accSoft:${t.soft}">${t.icon} ${t.title}</button>`).join('');
+
+content.insertAdjacentHTML('beforeend',THEMES.map((t,i)=>`${i===7?BANNER:''}
+<section class="theme reveal" id="t-${t.id}" data-theme="${t.id}" data-n="${t.items.length}" data-noun="${t.noun}" style="--acc:${t.acc};--acc2:${t.acc2};--accSoft:${t.soft}">
+  <div class="theme-head">
+    <span class="sicon" aria-hidden="true">${t.icon}</span>
+    <div class="tt"><h2><span class="tnum" aria-hidden="true">${t.num}</span> ${t.title}</h2><p class="theme-desc">${t.desc}</p></div>
+    <span class="count"></span>
+  </div>
+  <aside class="tip"><span class="tip-label">💡 Nota educativa</span><p>${t.tip}</p></aside>
+  <ul class="items">${t.items.map((q,idx)=>`<li class="item"><span class="em" aria-hidden="true">${q[0]}</span><span class="qnum">${idx+1}</span><span class="qtext" data-orig="${esc(q[1])}">${esc(q[1])}</span></li>`).join('')}</ul>
+</section>`).join(''));
+
+document.querySelectorAll('#content li.item').forEach(li=>{li.dataset.q=norm(li.querySelector('.qtext').dataset.orig)});
+const sections=[...document.querySelectorAll('#content section.theme')];
+let active='todos';
+
+function applyFilter(){
+  const q=norm(input.value.trim()),raw=input.value.trim();
+  let total=0;
+  sections.forEach(sec=>{
+    const themeOk=active==='todos'||sec.dataset.theme===active;
+    let vis=0;
+    sec.querySelectorAll('li.item').forEach(li=>{
+      const show=themeOk&&(!q||li.dataset.q.includes(q));
+      li.style.display=show?'':'none';
+      if(show)vis++;
+    });
+    sec.style.display=(q?vis>0:themeOk)?'':'none';
+    sec.querySelector('.count').textContent=q?`${vis} ${vis===1?'resultado':'resultados'}`:`${sec.dataset.n} ${sec.dataset.noun}`;
+    if(q)total+=vis;
+  });
+  const banner=document.querySelector('.banner');
+  if(banner)banner.style.display=q?'none':'';
+  emptyEl.style.display=(q&&total===0)?'block':'none';
+  highlight(raw);
+}
+
+function highlight(raw){
+  document.querySelectorAll('.qtext').forEach(el=>{
+    const orig=el.dataset.orig;
+    if(!raw||raw.length<2){el.textContent=orig;return}
+    const i=orig.toLowerCase().indexOf(raw.toLowerCase());
+    if(i<0){el.textContent=orig;return}
+    el.innerHTML=esc(orig.slice(0,i))+'<mark>'+esc(orig.slice(i,i+raw.length))+'</mark>'+esc(orig.slice(i+raw.length));
+  });
+}
+
+chipsEl.addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  chipsEl.querySelectorAll('.chip').forEach(c=>c.classList.toggle('active',c===b));
+  active=b.dataset.t;
+  applyFilter();
+  if(active!=='todos'&&document.getElementById('t-'+active))document.getElementById('t-'+active).scrollIntoView({behavior:'smooth',block:'start'});
+});
+input.addEventListener('input',applyFilter);
+
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.04});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* parallax 3D do casal */
+const scene=document.getElementById('scene');
+if(scene&&matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const inner=scene.querySelector('.scene-inner');
+  addEventListener('pointermove',e=>{
+    const r=scene.getBoundingClientRect();
+    if(r.bottom<0||r.top>innerHeight)return;
+    const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+    inner.style.transform=`rotateY(${(x*10).toFixed(2)}deg) rotateX(${(-y*8).toFixed(2)}deg)`;
+  },{passive:true});
+}
+
+const bar=$('#progress'),topBtn=$('#top');let ticking=false;
+addEventListener('scroll',()=>{
+  if(ticking)return;ticking=true;
+  requestAnimationFrame(()=>{
+    const h=document.documentElement;
+    bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    topBtn.style.display=h.scrollTop>700?'grid':'none';
+    ticking=false;
+  });
+},{passive:true});
+topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+
+applyFilter();
+</script>
+</body>
+</html>
